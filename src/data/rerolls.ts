@@ -795,4 +795,5 @@ export const rerollDays: { [day: number]: number } = {
 	1452: 2,
 	1453: 1,
 	1455: 3,
+	1456: 1,
 };
