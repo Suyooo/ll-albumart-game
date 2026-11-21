@@ -3813,5 +3813,14 @@
 		"artistEn": "Hasunosora Girls' High School Idol Club",
 		"titleJa": "ソレイユスマイル",
 		"artistJa": "蓮ノ空女学院スクールアイドルクラブ"
+	},
+	{
+		"url": "/albumart/liella_songbirds.jpg",
+		"startOnDay": 1492,
+		"weight": 1000,
+		"titleEn": "Songbirds",
+		"artistEn": "Liella!",
+		"titleJa": "Songbirds",
+		"artistJa": "Liella!"
 	}
 ]
