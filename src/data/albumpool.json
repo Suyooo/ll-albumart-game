@@ -3822,5 +3822,14 @@
 		"artistEn": "Liella!",
 		"titleJa": "Songbirds",
 		"artistJa": "Liella!"
+	},
+	{
+		"url": "/albumart/ikizuraibu_atsumare-unit-song-vol-1.jpg",
+		"startOnDay": 1508,
+		"weight": 1000,
+		"titleEn": "Atsumare Unit Song! vol.1",
+		"artistEn": "Ikizurai-Bu!",
+		"titleJa": "あつまれユニットソング！ vol.1",
+		"artistJa": "いきづらい部!"
 	}
 ]
